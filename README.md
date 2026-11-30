@@ -4,6 +4,13 @@
 
 Each one is a complete video workflow. Some start from your own raw footage and some start from nothing at all, and all of them end with a finished, voiced, edited MP4.
 
+> ### 🎬 Coming soon: the FULL COURSE
+> **YouTube Automation With Claude: Full Course + 8 Free Skills.** 30 minutes, from zero to your first finished video: what Claude is, installing it, your first skill, your first video from one sentence, rendering faster on your own computer, finding video ideas people already search for, every skill on this page in action, and your first-week plan.
+>
+> 🔔 **[Subscribe and turn on notifications](https://www.youtube.com/channel/UCF4_lP9bLTis35riqZ0_kiw?sub_confirmation=1)** so you see it the moment it goes live.
+>
+> 💬 New skills and videos are posted first on **[Telegram](https://t.me/MoneyMasteryhubYT)**.
+
 | Skill | What it makes | Download | Tutorial |
 |---|---|---|---|
 | 👑 **Entire History** 🆕 | "The ENTIRE History of X" videos in a cartoon style, like the big history channels: characters that act out the story, a real satellite map that flies to every place, real paintings and photos with faces circled, a family tree that draws itself for royal dynasties, and a host who travels through time. Works for countries, royal families, cities, brands, food and drink. Also makes the upload pack (titles, description with chapters, tags, pinned comment, thumbnail ideas, a Short script). | [**Download**](https://github.com/MoneyMasteryHub/free-claude-video-skills/raw/main/downloads/Entire-History-Studio.zip) | [Watch](https://youtu.be/ZtxYPLnF9RY) |
