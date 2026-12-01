@@ -9,6 +9,8 @@ Each one is a complete video workflow. Some start from your own raw footage and 
 >
 > ▶️ **[Watch the full course](https://www.youtube.com/watch?v=O_am14xr-Wg)** · 🔔 **[Subscribe](https://www.youtube.com/channel/UCF4_lP9bLTis35riqZ0_kiw?sub_confirmation=1)** for the next free skills
 >
+> 🎹 **New: [Music Studio for Claude](https://github.com/MoneyMasteryHub/Music-Studio-for-Claude)** — Claude composes, mixes and masters original music, scores your videos scene by scene, and adds real rain and fire sounds. Free.
+>
 > 💬 New skills and videos are posted first on **[Telegram](https://t.me/MoneyMasteryhubYT)**.
 
 | Skill | What it makes | Download | Tutorial |
