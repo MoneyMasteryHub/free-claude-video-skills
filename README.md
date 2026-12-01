@@ -4,10 +4,10 @@
 
 Each one is a complete video workflow. Some start from your own raw footage and some start from nothing at all, and all of them end with a finished, voiced, edited MP4.
 
-> ### 🎬 Coming soon: the FULL COURSE
-> **YouTube Automation With Claude: Full Course + 8 Free Skills.** 30 minutes, from zero to your first finished video: what Claude is, installing it, your first skill, your first video from one sentence, rendering faster on your own computer, finding video ideas people already search for, every skill on this page in action, and your first-week plan.
+> ### 🎬 New: the FULL COURSE is live
+> **[YouTube Automation With Claude: Full Course + 8 Free Skills](https://www.youtube.com/watch?v=O_am14xr-Wg)**. 30 minutes, from zero to your first finished video: what Claude is, installing it, your first skill, your first video from one sentence, rendering faster on your own computer, finding video ideas people already search for, every skill on this page in action, and your first-week plan.
 >
-> 🔔 **[Subscribe and turn on notifications](https://www.youtube.com/channel/UCF4_lP9bLTis35riqZ0_kiw?sub_confirmation=1)** so you see it the moment it goes live.
+> ▶️ **[Watch the full course](https://www.youtube.com/watch?v=O_am14xr-Wg)** · 🔔 **[Subscribe](https://www.youtube.com/channel/UCF4_lP9bLTis35riqZ0_kiw?sub_confirmation=1)** for the next free skills
 >
 > 💬 New skills and videos are posted first on **[Telegram](https://t.me/MoneyMasteryhubYT)**.
 
