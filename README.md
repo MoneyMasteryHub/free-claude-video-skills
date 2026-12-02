@@ -12,6 +12,8 @@ Each one is a complete video workflow. Some start from your own raw footage and 
 > 🎹 **New: [Music Studio for Claude](https://github.com/MoneyMasteryHub/Music-Studio-for-Claude)** — Claude composes, mixes and masters original music, scores your videos scene by scene, and adds real rain and fire sounds. Free.
 >
 > 💬 New skills and videos are posted first on **[Telegram](https://t.me/MoneyMasteryhubYT)**.
+>
+> 📬 **Get the next free skills first:** [join the list here](https://forms.gle/3nUkCcua9qf1TXTcA) (takes 10 seconds). About 10 new free skills are coming before the end of the year.
 
 | Skill | What it makes | Download | Tutorial |
 |---|---|---|---|
