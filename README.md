@@ -22,6 +22,8 @@ Each one is a complete video workflow. Some start from your own raw footage and 
 >
 > 🎹 **New: [Music Studio for Claude](https://github.com/MoneyMasteryHub/Music-Studio-for-Claude)** — Claude composes, mixes and masters original music, scores your videos scene by scene, and adds real rain and fire sounds. Free.
 >
+> 🧍 **New: [MMH Character Builder](https://mmh-character-builder.pages.dev/)**: make your own 3D cartoon character for your channel, free, in your browser. Two styles, nothing to install. [See how it works](https://github.com/MoneyMasteryHub/free-3d-character-creator).
+>
 > 💬 New skills and videos are posted first on **[Telegram](https://t.me/MoneyMasteryhubYT)**.
 >
 > 📬 **Get the next free skills first:** [join the list here](https://forms.gle/3nUkCcua9qf1TXTcA) (takes 10 seconds). About 10 new free skills are coming before the end of the year.
